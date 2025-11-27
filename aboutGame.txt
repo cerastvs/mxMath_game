@@ -1,0 +1,32 @@
+title: MATH XP-Is an innovative game-based learning intervention designed to make arithmetic lessons fun, challenging, and motivating. Inspired by the popular mobile game Zombie Tsunami, this educational version transforms ordinary math drills into an exciting adventure that promotes engagement, mastery, and enjoyment in learning arithmetic.
+
+HOW TO PLAY THIS GAME?
+
+In the game, the player controls a running character that continuously moves through a different path filled with different object and coins. While running, the character can collect coins — usually one or two at a time — which serve as rewards that players can later
+use to buy avatars or unlock new
+character designs.
+
+Each jump of the character reveals a part of an arithmetic problem:
+On the first jump, the player collects a object that shows the first
+number.
+On the second jump, the next object displays an arithmetic operation
+(addition, subtraction, multiplication, or division).
+On the third jump, another object reveals the second number,
+completing the equation.
+
+GAME RULES-
+The game has three levels of difficulty:
+Easy evel – one-digit numbers and basic operations.
+Medium Level – a mix of one- and two-digit numbers for moderate difficulty.
+Hard Level – two-digit numbers with regrouping for advanced computation.
+After successfully completing the three levels (Easy, Medium, and Hard), a special bonus
+stage appears where many coins are scattered along the path. The player can collect as
+many coins as possible before the time runs out. These coins can be used to purchase new
+avatars or character skins, adding a personalized and motivational touch to the learning
+experience.
+
+After collecting the three stars, the player
+encounters three different paths, each showing a
+possible answer to the arithmetic problem — one
+correct and two incorrect. The player must jump
+toward the correct path
